@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coach Barbell, the gym app for beginners</title>
+  <meta name="description" content="An iPhone app for people who are new to the gym. It plans each workout, sets the weights and times your rest.">
+  <meta name="theme-color" content="#ffe500">
+  <link rel="canonical" href="https://coachbarbell.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coach Barbell, the gym app for beginners">
+  <meta property="og:description" content="An iPhone app for people who are new to the gym. It plans each workout, sets the weights and times your rest.">
+  <meta property="og:url" content="https://coachbarbell.com/">
+  <meta property="og:image" content="https://coachbarbell.com/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="hero">
+  <header class="top in">
+      <a class="brand" href="./"><img src="./icon.svg" alt="" width="36" height="36">Coach Barbell</a>
+      <nav aria-label="Pages"><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav>
+    </header>
+    <div class="hero-grid in">
+      <div class="hero-words">
+        <h1><span>Go to the gym.</span> <span>Know what to do.</span></h1>
+        <p>Coach Barbell is an iPhone app for people who are new to the gym. It plans each workout, sets the weights and times your rest. You just lift.</p>
+        <p class="soon">Coming to iPhone</p>
+      </div>
+      <div class="phone" data-demo data-state="work">
+        <div class="screen">
+          <div class="panel">
+            <p class="name">Chest press</p>
+            <p class="kilos">20 kg</p>
+            <p data-line>Set 1 of 3, 8 to 10 times</p>
+          </div>
+          <div class="sets">
+            <div class="tiles">
+              <button type="button" data-set data-state="next">20 kg<b>8–10</b></button>
+              <button type="button" data-set data-state="later">20 kg<b>8–10</b></button>
+              <button type="button" data-set data-state="later">20 kg<b>8–10</b></button>
+            </div>
+            <div class="hint"><span data-hint></span><button type="button" data-again hidden>Start again</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <main>
+    <section class="facts in" aria-label="How it works">
+      <div>
+        <h2>Six questions, then a plan</h2>
+        <p>Tell it your goal, how often you can go and how long you have. Your first workout is ready right away.</p>
+      </div>
+      <div>
+        <h2>Tap a set when it’s done</h2>
+        <p>That is all the logging there is. The screen turns yellow while you rest and black when it’s time to lift.</p>
+      </div>
+      <div>
+        <h2>The weights follow you</h2>
+        <p>When every set goes well, the next workout gets a little heavier. After a long break you can start lighter.</p>
+      </div>
+    </section>
+    <section class="private">
+      <div class="in">
+        <div>
+        <h2>Your workouts stay on your phone</h2>
+        <p>You don’t need an account to train. There are no ads and no tracking, and we never see your workouts. <a href="privacy/">Read the privacy policy</a></p>
+        </div>
+        <img src="icon.svg" alt="" width="260" height="260">
+      </div>
+    </section>
+  </main>
+  <script type="module" src="demo.js"></script>
+  <footer>
+    <div class="in">
+      <p>Coach Barbell gives general training advice, not medical advice. If you have an injury or a health condition, check with a doctor first.</p>
+      <p><a href="./support/">Support</a> and <a href="./privacy/">privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
