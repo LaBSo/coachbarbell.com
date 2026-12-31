@@ -4,5 +4,5 @@ import globals from 'globals';
 export default [
   js.configs.recommended,
   { files: ['docs/**/*.js'], languageOptions: { globals: globals.browser } },
-  { files: ['test/**/*.js'], languageOptions: { globals: globals.node } },
+  { files: ['test/**/*.js', 'scripts/**/*.js'], languageOptions: { globals: globals.node } },
 ];
